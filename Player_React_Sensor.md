@@ -10,6 +10,6 @@
 # Contents
 * If you want to change sensor area, change Position or Box Collider's Size.
 * If you want to use "Player_React_Sensor" alone, set UdonBehaviour which sensor notifies.
-* when player enter sensor area, sensor call " Entered Method Name ".
-* when player exit sensor area, sensor call " Exited Method Name ".
+* When player enter sensor area, sensor call " Entered Method Name ".
+* When player exit sensor area, sensor call " Exited Method Name ".
 * Calling method is locally, it is not synced.
