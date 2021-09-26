@@ -8,5 +8,5 @@
 
 # Contents
 * Set animation controller to animator's controller.
-* To change door move, use "Automatic_Mover_Rotate". It is animation override controller. I think using animation override controller is better way to change door type.
+* To change door type to hinged door, use "Automatic_Mover_Rotate". It is animation override controller. Maybe using animation override controller is better way to change door type.
 * If you make new animation controller, bool parameter named "Open" is need.
