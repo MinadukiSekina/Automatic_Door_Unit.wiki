@@ -1,4 +1,4 @@
-Welcome to the "Automatic Door Unit" wiki!
+# Welcome to the "Automatic Door Unit" wiki!
 
 「Automatic_Door_Unit」はVRChat World(SDK3)用のギミックです。プレイヤーが近付くと自動で扉を開き、離れると自動で閉じます。
 利用には、ワールド用のVRChat SDK3 に加えて、UdonSharp も必要です。
